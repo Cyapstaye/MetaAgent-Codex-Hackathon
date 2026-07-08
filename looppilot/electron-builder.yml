@@ -1,0 +1,25 @@
+appId: com.looppilot.app
+productName: LoopPilot
+directories:
+  buildResources: build
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!test-harness/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+asarUnpack:
+  - resources/**
+mac:
+  target:
+    - dmg
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    - NSAppleEventsUsageDescription: LoopPilot drives on-screen harnesses via automation.
+  notarize: false
+  identity: null
+dmg:
+  artifactName: ${name}-${version}.${ext}
+npmRebuild: false

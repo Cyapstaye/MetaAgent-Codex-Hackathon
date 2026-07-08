@@ -1,0 +1,9 @@
+.DS_Store
+.claude/
+
+# looppilot build artifacts
+looppilot/node_modules/
+looppilot/dist/
+looppilot/out/
+looppilot/.eslintcache
+looppilot/*.log*
